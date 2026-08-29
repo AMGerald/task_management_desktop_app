@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TaskManagement.Desktop.Application/TaskManagement.Desktop.Application.csproj" />
+    <Project Path="src/TaskManagement.Desktop.Contracts/TaskManagement.Desktop.Contracts.csproj" />
+    <Project Path="src/TaskManagement.Desktop.Infrastructure/TaskManagement.Desktop.Infrastructure.csproj" />
+    <Project Path="src/TaskManagement.Desktop/TaskManagement.Desktop.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,20 @@
+2026-08-26 17:51:06.266 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-26 17:51:06.291 -05:00 [INF] Hosting environment: Production
+2026-08-26 17:51:06.291 -05:00 [INF] Content root path: E:\WORK\pROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop
+2026-08-26 17:51:27.483 -05:00 [INF] Start processing HTTP request POST http://localhost:5023/api/Auth/login
+2026-08-26 17:51:27.487 -05:00 [INF] Sending HTTP request POST http://localhost:5023/api/Auth/login
+2026-08-26 17:51:27.559 -05:00 [INF] Received HTTP response headers after 70.1309ms - 200
+2026-08-26 17:51:27.561 -05:00 [INF] End processing HTTP request after 84.7869ms - 200
+2026-08-26 17:51:31.305 -05:00 [INF] Start processing HTTP request POST http://localhost:5023/api/Auth/logout
+2026-08-26 17:51:31.306 -05:00 [INF] Sending HTTP request POST http://localhost:5023/api/Auth/logout
+2026-08-26 17:51:31.315 -05:00 [INF] Received HTTP response headers after 9.325ms - 204
+2026-08-26 17:51:31.316 -05:00 [INF] End processing HTTP request after 10.5568ms - 204
+2026-08-26 17:51:37.759 -05:00 [INF] Start processing HTTP request POST http://localhost:5023/api/Auth/login
+2026-08-26 17:51:37.759 -05:00 [INF] Sending HTTP request POST http://localhost:5023/api/Auth/login
+2026-08-26 17:51:37.779 -05:00 [INF] Received HTTP response headers after 19.9779ms - 200
+2026-08-26 17:51:37.779 -05:00 [INF] End processing HTTP request after 20.2354ms - 200
+2026-08-26 17:51:38.709 -05:00 [INF] Application is shutting down...
+2026-08-26 17:51:44.001 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-26 17:51:44.025 -05:00 [INF] Hosting environment: Production
+2026-08-26 17:51:44.026 -05:00 [INF] Content root path: E:\WORK\pROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop
+2026-08-26 17:51:46.860 -05:00 [INF] Application is shutting down...

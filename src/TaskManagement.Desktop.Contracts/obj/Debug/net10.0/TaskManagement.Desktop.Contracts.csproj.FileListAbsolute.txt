@@ -1,0 +1,11 @@
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Contracts\bin\Debug\net10.0\TaskManagement.Desktop.Contracts.deps.json
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Contracts\bin\Debug\net10.0\TaskManagement.Desktop.Contracts.dll
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Contracts\bin\Debug\net10.0\TaskManagement.Desktop.Contracts.pdb
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Contracts\obj\Debug\net10.0\TaskManagement.Desktop.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Contracts\obj\Debug\net10.0\TaskManagement.Desktop.Contracts.AssemblyInfoInputs.cache
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Contracts\obj\Debug\net10.0\TaskManagement.Desktop.Contracts.AssemblyInfo.cs
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Contracts\obj\Debug\net10.0\TaskManagement.Desktop.Contracts.csproj.CoreCompileInputs.cache
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Contracts\obj\Debug\net10.0\TaskManagement.Desktop.Contracts.dll
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Contracts\obj\Debug\net10.0\refint\TaskManagement.Desktop.Contracts.dll
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Contracts\obj\Debug\net10.0\TaskManagement.Desktop.Contracts.pdb
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Contracts\obj\Debug\net10.0\ref\TaskManagement.Desktop.Contracts.dll

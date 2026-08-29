@@ -1,0 +1,152 @@
+2026-08-28 10:29:53.237 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-28 10:29:53.262 -05:00 [INF] Hosting environment: Production
+2026-08-28 10:29:53.262 -05:00 [INF] Content root path: E:\WORK\pROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop
+2026-08-28 10:29:53.579 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:29:53.584 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:29:53.627 -05:00 [INF] Received HTTP response headers after 40.2914ms - 200
+2026-08-28 10:29:53.765 -05:00 [INF] End processing HTTP request after 191.766ms - 200
+2026-08-28 10:29:53.786 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:29:53.786 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:29:53.789 -05:00 [INF] Received HTTP response headers after 3.5359ms - 200
+2026-08-28 10:29:53.795 -05:00 [INF] End processing HTTP request after 9.8525ms - 200
+2026-08-28 10:30:00.135 -05:00 [INF] Start processing HTTP request POST http://localhost:5023/api/Auth/logout
+2026-08-28 10:30:00.135 -05:00 [INF] Sending HTTP request POST http://localhost:5023/api/Auth/logout
+2026-08-28 10:30:00.146 -05:00 [INF] Received HTTP response headers after 10.3799ms - 204
+2026-08-28 10:30:00.146 -05:00 [INF] End processing HTTP request after 10.7148ms - 204
+2026-08-28 10:30:05.869 -05:00 [INF] Start processing HTTP request POST http://localhost:5023/api/Auth/login
+2026-08-28 10:30:05.869 -05:00 [INF] Sending HTTP request POST http://localhost:5023/api/Auth/login
+2026-08-28 10:30:05.886 -05:00 [INF] Received HTTP response headers after 16.5319ms - 200
+2026-08-28 10:30:05.886 -05:00 [INF] End processing HTTP request after 16.7846ms - 200
+2026-08-28 10:30:05.890 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:30:05.890 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:30:05.893 -05:00 [INF] Received HTTP response headers after 2.2841ms - 200
+2026-08-28 10:30:05.893 -05:00 [INF] End processing HTTP request after 2.5701ms - 200
+2026-08-28 10:30:05.894 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:30:05.894 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:30:05.896 -05:00 [INF] Received HTTP response headers after 2.0697ms - 200
+2026-08-28 10:30:05.897 -05:00 [INF] End processing HTTP request after 3.1673ms - 200
+2026-08-28 10:30:07.079 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects/invitations_received?*
+2026-08-28 10:30:07.079 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects/invitations_received?*
+2026-08-28 10:30:07.083 -05:00 [INF] Received HTTP response headers after 3.7397ms - 200
+2026-08-28 10:30:07.084 -05:00 [INF] End processing HTTP request after 5.1612ms - 200
+2026-08-28 10:30:17.364 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects/invitations_received?*
+2026-08-28 10:30:17.365 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects/invitations_received?*
+2026-08-28 10:30:17.371 -05:00 [INF] Received HTTP response headers after 6.8961ms - 200
+2026-08-28 10:30:17.372 -05:00 [INF] End processing HTTP request after 7.1905ms - 200
+2026-08-28 10:30:22.048 -05:00 [INF] Start processing HTTP request POST http://localhost:5023/api/Projects/response_invitation
+2026-08-28 10:30:22.048 -05:00 [INF] Sending HTTP request POST http://localhost:5023/api/Projects/response_invitation
+2026-08-28 10:30:22.080 -05:00 [INF] Received HTTP response headers after 32.0375ms - 200
+2026-08-28 10:30:22.080 -05:00 [INF] End processing HTTP request after 32.3071ms - 200
+2026-08-28 10:30:22.082 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects/invitations_received?*
+2026-08-28 10:30:22.082 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects/invitations_received?*
+2026-08-28 10:30:22.085 -05:00 [INF] Received HTTP response headers after 2.7843ms - 200
+2026-08-28 10:30:22.085 -05:00 [INF] End processing HTTP request after 3.0573ms - 200
+2026-08-28 10:30:32.766 -05:00 [INF] Application is shutting down...
+2026-08-28 12:23:47.000 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-28 12:23:47.027 -05:00 [INF] Hosting environment: Production
+2026-08-28 12:23:47.027 -05:00 [INF] Content root path: E:\WORK\pROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop
+2026-08-28 12:23:47.298 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 12:23:47.302 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 12:23:51.442 -05:00 [INF] HTTP request failed after 4138.5626ms
+System.Net.Http.HttpRequestException: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión. (localhost:5023)
+ ---> System.Net.Sockets.SocketException (10061): No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|115_0(HttpRequestMessage request, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+2026-08-28 12:23:51.448 -05:00 [INF] HTTP request failed after 4156.891ms
+System.Net.Http.HttpRequestException: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión. (localhost:5023)
+ ---> System.Net.Sockets.SocketException (10061): No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|115_0(HttpRequestMessage request, CancellationToken cancellationToken)
+   at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+   at TaskManagement.Desktop.Infrastructure.Api.AuthHeaderHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) in E:\WORK\pROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Infrastructure\Api\AuthHeaderHandler.cs:line 23
+   at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.<SendCoreAsync>g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)
+2026-08-28 12:23:52.280 -05:00 [INF] Application is shutting down...
+2026-08-28 12:24:19.300 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-28 12:24:19.322 -05:00 [INF] Hosting environment: Production
+2026-08-28 12:24:19.322 -05:00 [INF] Content root path: E:\WORK\pROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop
+2026-08-28 12:24:19.593 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 12:24:19.598 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 12:24:19.923 -05:00 [INF] Received HTTP response headers after 323.2454ms - 200
+2026-08-28 12:24:19.925 -05:00 [INF] End processing HTTP request after 338.3151ms - 200
+2026-08-28 12:24:19.943 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 12:24:19.943 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 12:24:20.005 -05:00 [INF] Received HTTP response headers after 62.128ms - 200
+2026-08-28 12:24:20.005 -05:00 [INF] End processing HTTP request after 62.6813ms - 200
+2026-08-28 12:24:36.488 -05:00 [INF] Start processing HTTP request POST http://localhost:5023/api/Auth/logout
+2026-08-28 12:24:36.488 -05:00 [INF] Sending HTTP request POST http://localhost:5023/api/Auth/logout
+2026-08-28 12:24:36.497 -05:00 [INF] Received HTTP response headers after 9.1045ms - 204
+2026-08-28 12:24:36.497 -05:00 [INF] End processing HTTP request after 9.4046ms - 204
+2026-08-28 12:26:54.270 -05:00 [INF] Start processing HTTP request POST http://localhost:5023/api/Auth/login
+2026-08-28 12:26:54.270 -05:00 [INF] Sending HTTP request POST http://localhost:5023/api/Auth/login
+2026-08-28 12:26:54.457 -05:00 [INF] Received HTTP response headers after 187.7072ms - 200
+2026-08-28 12:26:54.458 -05:00 [INF] End processing HTTP request after 188.0102ms - 200
+2026-08-28 12:26:54.463 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 12:26:54.463 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 12:26:54.467 -05:00 [INF] Received HTTP response headers after 4.1644ms - 200
+2026-08-28 12:26:54.467 -05:00 [INF] End processing HTTP request after 4.7124ms - 200
+2026-08-28 12:26:54.470 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 12:26:54.470 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 12:26:54.488 -05:00 [INF] Received HTTP response headers after 18.4585ms - 200
+2026-08-28 12:26:54.488 -05:00 [INF] End processing HTTP request after 18.7932ms - 200
+2026-08-28 12:27:34.573 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Notifications
+2026-08-28 12:27:34.573 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Notifications
+2026-08-28 12:27:34.607 -05:00 [INF] Received HTTP response headers after 34.0997ms - 200
+2026-08-28 12:27:34.607 -05:00 [INF] End processing HTTP request after 34.417ms - 200
+2026-08-28 12:27:36.343 -05:00 [INF] Start processing HTTP request PATCH http://localhost:5023/api/Notifications/7/read
+2026-08-28 12:27:36.343 -05:00 [INF] Sending HTTP request PATCH http://localhost:5023/api/Notifications/7/read
+2026-08-28 12:27:36.366 -05:00 [INF] Received HTTP response headers after 23.1598ms - 204
+2026-08-28 12:27:36.366 -05:00 [INF] End processing HTTP request after 23.4848ms - 204
+2026-08-28 12:27:37.093 -05:00 [INF] Start processing HTTP request PATCH http://localhost:5023/api/Notifications/2/read
+2026-08-28 12:27:37.093 -05:00 [INF] Sending HTTP request PATCH http://localhost:5023/api/Notifications/2/read
+2026-08-28 12:27:37.101 -05:00 [INF] Received HTTP response headers after 7.6391ms - 204
+2026-08-28 12:27:37.101 -05:00 [INF] End processing HTTP request after 8.3784ms - 204
+2026-08-28 12:27:37.447 -05:00 [INF] Start processing HTTP request PATCH http://localhost:5023/api/Notifications/6/read
+2026-08-28 12:27:37.447 -05:00 [INF] Sending HTTP request PATCH http://localhost:5023/api/Notifications/6/read
+2026-08-28 12:27:37.453 -05:00 [INF] Received HTTP response headers after 5.557ms - 204
+2026-08-28 12:27:37.453 -05:00 [INF] End processing HTTP request after 5.9299ms - 204
+2026-08-28 12:27:37.849 -05:00 [INF] Start processing HTTP request PATCH http://localhost:5023/api/Notifications/1/read
+2026-08-28 12:27:37.849 -05:00 [INF] Sending HTTP request PATCH http://localhost:5023/api/Notifications/1/read
+2026-08-28 12:27:37.854 -05:00 [INF] Received HTTP response headers after 5.2255ms - 204
+2026-08-28 12:27:37.854 -05:00 [INF] End processing HTTP request after 5.614ms - 204
+2026-08-28 12:27:48.729 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects/invitations_received?*
+2026-08-28 12:27:48.729 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects/invitations_received?*
+2026-08-28 12:27:48.759 -05:00 [INF] Received HTTP response headers after 29.8258ms - 200
+2026-08-28 12:27:48.759 -05:00 [INF] End processing HTTP request after 30.0647ms - 200
+2026-08-28 12:27:49.444 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Notifications
+2026-08-28 12:27:49.444 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Notifications
+2026-08-28 12:27:49.446 -05:00 [INF] Received HTTP response headers after 2.3478ms - 200
+2026-08-28 12:27:49.446 -05:00 [INF] End processing HTTP request after 2.542ms - 200
+2026-08-28 12:28:05.421 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects/invitations_received?*
+2026-08-28 12:28:05.421 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects/invitations_received?*
+2026-08-28 12:28:05.428 -05:00 [INF] Received HTTP response headers after 4.6247ms - 200
+2026-08-28 12:28:05.428 -05:00 [INF] End processing HTTP request after 7.3223ms - 200
+2026-08-28 12:28:10.408 -05:00 [INF] Start processing HTTP request POST http://localhost:5023/api/Projects/response_invitation
+2026-08-28 12:28:10.408 -05:00 [INF] Sending HTTP request POST http://localhost:5023/api/Projects/response_invitation
+2026-08-28 12:28:10.453 -05:00 [INF] Received HTTP response headers after 45.504ms - 200
+2026-08-28 12:28:10.453 -05:00 [INF] End processing HTTP request after 45.7303ms - 200
+2026-08-28 12:28:10.456 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects/invitations_received?*
+2026-08-28 12:28:10.456 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects/invitations_received?*
+2026-08-28 12:28:10.458 -05:00 [INF] Received HTTP response headers after 2.8712ms - 200
+2026-08-28 12:28:10.459 -05:00 [INF] End processing HTTP request after 3.0528ms - 200
+2026-08-28 12:28:22.961 -05:00 [INF] Application is shutting down...

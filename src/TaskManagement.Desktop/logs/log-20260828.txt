@@ -1,0 +1,216 @@
+2026-08-28 10:01:12.407 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-28 10:01:12.429 -05:00 [INF] Hosting environment: Production
+2026-08-28 10:01:12.429 -05:00 [INF] Content root path: E:\WORK\pROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop
+2026-08-28 10:01:12.694 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:01:12.699 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:01:12.743 -05:00 [INF] Received HTTP response headers after 41.7673ms - 200
+2026-08-28 10:01:12.876 -05:00 [INF] End processing HTTP request after 187.3298ms - 200
+2026-08-28 10:01:14.344 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects/5
+2026-08-28 10:01:14.347 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects/5
+2026-08-28 10:01:14.350 -05:00 [INF] Received HTTP response headers after 2.682ms - 200
+2026-08-28 10:01:14.353 -05:00 [INF] End processing HTTP request after 9.5034ms - 200
+2026-08-28 10:01:14.357 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Task/by_project/5?*
+2026-08-28 10:01:14.357 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Task/by_project/5?*
+2026-08-28 10:01:14.364 -05:00 [INF] Received HTTP response headers after 7.5213ms - 200
+2026-08-28 10:01:14.365 -05:00 [INF] End processing HTTP request after 7.8149ms - 200
+2026-08-28 10:01:15.439 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:01:15.439 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:01:15.442 -05:00 [INF] Received HTTP response headers after 2.9732ms - 200
+2026-08-28 10:01:15.443 -05:00 [INF] End processing HTTP request after 3.7203ms - 200
+2026-08-28 10:01:17.501 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects/5
+2026-08-28 10:01:17.501 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects/5
+2026-08-28 10:01:17.503 -05:00 [INF] Received HTTP response headers after 2.7697ms - 200
+2026-08-28 10:01:17.504 -05:00 [INF] End processing HTTP request after 3.5877ms - 200
+2026-08-28 10:01:17.506 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Task/by_project/5?*
+2026-08-28 10:01:17.506 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Task/by_project/5?*
+2026-08-28 10:01:17.511 -05:00 [INF] Received HTTP response headers after 4.969ms - 200
+2026-08-28 10:01:17.511 -05:00 [INF] End processing HTTP request after 5.254ms - 200
+2026-08-28 10:01:18.223 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:01:18.223 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:01:18.227 -05:00 [INF] Received HTTP response headers after 3.1925ms - 200
+2026-08-28 10:01:18.228 -05:00 [INF] End processing HTTP request after 4.2032ms - 200
+2026-08-28 10:01:18.504 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects/5
+2026-08-28 10:01:18.504 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects/5
+2026-08-28 10:01:18.506 -05:00 [INF] Received HTTP response headers after 2.2276ms - 200
+2026-08-28 10:01:18.507 -05:00 [INF] End processing HTTP request after 3.6357ms - 200
+2026-08-28 10:01:18.508 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Task/by_project/5?*
+2026-08-28 10:01:18.508 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Task/by_project/5?*
+2026-08-28 10:01:18.512 -05:00 [INF] Received HTTP response headers after 4.1129ms - 200
+2026-08-28 10:01:18.512 -05:00 [INF] End processing HTTP request after 4.3502ms - 200
+2026-08-28 10:01:19.542 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:01:19.542 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:01:19.545 -05:00 [INF] Received HTTP response headers after 2.8787ms - 200
+2026-08-28 10:01:19.546 -05:00 [INF] End processing HTTP request after 3.7727ms - 200
+2026-08-28 10:06:32.449 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects/5
+2026-08-28 10:06:32.449 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects/5
+2026-08-28 10:06:32.454 -05:00 [INF] Received HTTP response headers after 5.3155ms - 200
+2026-08-28 10:06:32.455 -05:00 [INF] End processing HTTP request after 5.7369ms - 200
+2026-08-28 10:06:32.457 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Task/by_project/5?*
+2026-08-28 10:06:32.457 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Task/by_project/5?*
+2026-08-28 10:06:32.465 -05:00 [INF] Received HTTP response headers after 8.438ms - 200
+2026-08-28 10:06:32.465 -05:00 [INF] End processing HTTP request after 8.7928ms - 200
+2026-08-28 10:06:33.698 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:06:33.698 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:06:33.701 -05:00 [INF] Received HTTP response headers after 3.5797ms - 200
+2026-08-28 10:06:33.702 -05:00 [INF] End processing HTTP request after 4.2439ms - 200
+2026-08-28 10:06:34.184 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects/5
+2026-08-28 10:06:34.184 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects/5
+2026-08-28 10:06:34.186 -05:00 [INF] Received HTTP response headers after 2.0701ms - 200
+2026-08-28 10:06:34.188 -05:00 [INF] End processing HTTP request after 3.3749ms - 200
+2026-08-28 10:06:34.188 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Task/by_project/5?*
+2026-08-28 10:06:34.188 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Task/by_project/5?*
+2026-08-28 10:06:34.192 -05:00 [INF] Received HTTP response headers after 4.1795ms - 200
+2026-08-28 10:06:34.192 -05:00 [INF] End processing HTTP request after 4.3493ms - 200
+2026-08-28 10:06:35.051 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:06:35.052 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:06:35.054 -05:00 [INF] Received HTTP response headers after 2.821ms - 200
+2026-08-28 10:06:35.055 -05:00 [INF] End processing HTTP request after 3.4031ms - 200
+2026-08-28 10:06:37.205 -05:00 [INF] Application is shutting down...
+2026-08-28 10:28:21.475 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-28 10:28:21.496 -05:00 [INF] Hosting environment: Production
+2026-08-28 10:28:21.496 -05:00 [INF] Content root path: E:\WORK\pROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop
+2026-08-28 10:28:21.767 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:28:21.772 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:28:21.819 -05:00 [INF] Received HTTP response headers after 45.6739ms - 200
+2026-08-28 10:28:21.972 -05:00 [INF] End processing HTTP request after 211.4442ms - 200
+2026-08-28 10:28:21.991 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:28:21.991 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:28:21.994 -05:00 [INF] Received HTTP response headers after 3.2769ms - 200
+2026-08-28 10:28:22.001 -05:00 [INF] End processing HTTP request after 10.2277ms - 200
+2026-08-28 10:28:25.737 -05:00 [INF] Start processing HTTP request POST http://localhost:5023/api/Projects
+2026-08-28 10:28:25.737 -05:00 [INF] Sending HTTP request POST http://localhost:5023/api/Projects
+2026-08-28 10:28:25.746 -05:00 [INF] Received HTTP response headers after 9.0594ms - 500
+2026-08-28 10:28:25.746 -05:00 [INF] End processing HTTP request after 9.3824ms - 500
+2026-08-28 10:28:28.194 -05:00 [INF] Start processing HTTP request POST http://localhost:5023/api/Projects
+2026-08-28 10:28:28.194 -05:00 [INF] Sending HTTP request POST http://localhost:5023/api/Projects
+2026-08-28 10:28:28.200 -05:00 [INF] Received HTTP response headers after 5.8543ms - 500
+2026-08-28 10:28:28.200 -05:00 [INF] End processing HTTP request after 6.534ms - 500
+2026-08-28 10:28:28.723 -05:00 [INF] Start processing HTTP request POST http://localhost:5023/api/Projects
+2026-08-28 10:28:28.723 -05:00 [INF] Sending HTTP request POST http://localhost:5023/api/Projects
+2026-08-28 10:28:28.729 -05:00 [INF] Received HTTP response headers after 5.5573ms - 500
+2026-08-28 10:28:28.729 -05:00 [INF] End processing HTTP request after 5.9123ms - 500
+2026-08-28 10:28:28.883 -05:00 [INF] Start processing HTTP request POST http://localhost:5023/api/Projects
+2026-08-28 10:28:28.883 -05:00 [INF] Sending HTTP request POST http://localhost:5023/api/Projects
+2026-08-28 10:28:28.889 -05:00 [INF] Received HTTP response headers after 5.9125ms - 500
+2026-08-28 10:28:28.889 -05:00 [INF] End processing HTTP request after 6.4995ms - 500
+2026-08-28 10:28:29.043 -05:00 [INF] Start processing HTTP request POST http://localhost:5023/api/Projects
+2026-08-28 10:28:29.043 -05:00 [INF] Sending HTTP request POST http://localhost:5023/api/Projects
+2026-08-28 10:28:29.049 -05:00 [INF] Received HTTP response headers after 5.6255ms - 500
+2026-08-28 10:28:29.049 -05:00 [INF] End processing HTTP request after 6.0047ms - 500
+2026-08-28 10:28:29.584 -05:00 [INF] Start processing HTTP request POST http://localhost:5023/api/Projects
+2026-08-28 10:28:29.584 -05:00 [INF] Sending HTTP request POST http://localhost:5023/api/Projects
+2026-08-28 10:28:29.590 -05:00 [INF] Received HTTP response headers after 5.5842ms - 500
+2026-08-28 10:28:29.590 -05:00 [INF] End processing HTTP request after 6.0261ms - 500
+2026-08-28 10:28:29.869 -05:00 [INF] Start processing HTTP request POST http://localhost:5023/api/Projects
+2026-08-28 10:28:29.869 -05:00 [INF] Sending HTTP request POST http://localhost:5023/api/Projects
+2026-08-28 10:28:29.875 -05:00 [INF] Received HTTP response headers after 5.4102ms - 500
+2026-08-28 10:28:29.875 -05:00 [INF] End processing HTTP request after 5.9375ms - 500
+2026-08-28 10:28:30.823 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:28:30.823 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:28:30.825 -05:00 [INF] Received HTTP response headers after 2.5511ms - 200
+2026-08-28 10:28:30.827 -05:00 [INF] End processing HTTP request after 3.8925ms - 200
+2026-08-28 10:28:30.827 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:28:30.827 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:28:30.830 -05:00 [INF] Received HTTP response headers after 2.7433ms - 200
+2026-08-28 10:28:30.832 -05:00 [INF] End processing HTTP request after 4.5838ms - 200
+2026-08-28 10:28:31.931 -05:00 [INF] Application is shutting down...
+2026-08-28 10:28:40.117 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-28 10:28:40.139 -05:00 [INF] Hosting environment: Production
+2026-08-28 10:28:40.139 -05:00 [INF] Content root path: E:\WORK\pROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop
+2026-08-28 10:28:40.414 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:28:40.420 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:28:40.465 -05:00 [INF] Received HTTP response headers after 43.4657ms - 200
+2026-08-28 10:28:40.612 -05:00 [INF] End processing HTTP request after 203.9153ms - 200
+2026-08-28 10:28:40.631 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:28:40.631 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:28:40.635 -05:00 [INF] Received HTTP response headers after 3.5972ms - 200
+2026-08-28 10:28:40.641 -05:00 [INF] End processing HTTP request after 10.4409ms - 200
+2026-08-28 10:28:41.773 -05:00 [INF] Start processing HTTP request POST http://localhost:5023/api/Auth/logout
+2026-08-28 10:28:41.773 -05:00 [INF] Sending HTTP request POST http://localhost:5023/api/Auth/logout
+2026-08-28 10:28:41.782 -05:00 [INF] Received HTTP response headers after 8.7168ms - 204
+2026-08-28 10:28:41.782 -05:00 [INF] End processing HTTP request after 9.0698ms - 204
+2026-08-28 10:29:00.564 -05:00 [INF] Start processing HTTP request POST http://localhost:5023/api/Auth/login
+2026-08-28 10:29:00.564 -05:00 [INF] Sending HTTP request POST http://localhost:5023/api/Auth/login
+2026-08-28 10:29:00.580 -05:00 [INF] Received HTTP response headers after 16.6713ms - 200
+2026-08-28 10:29:00.581 -05:00 [INF] End processing HTTP request after 16.9311ms - 200
+2026-08-28 10:29:00.585 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:29:00.585 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:29:00.588 -05:00 [INF] Received HTTP response headers after 2.2636ms - 200
+2026-08-28 10:29:00.588 -05:00 [INF] End processing HTTP request after 2.9159ms - 200
+2026-08-28 10:29:00.589 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:29:00.589 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:29:00.591 -05:00 [INF] Received HTTP response headers after 2.2466ms - 200
+2026-08-28 10:29:00.593 -05:00 [INF] End processing HTTP request after 3.8319ms - 200
+2026-08-28 10:29:30.337 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:29:30.337 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:29:30.354 -05:00 [INF] Received HTTP response headers after 16.6617ms - 200
+2026-08-28 10:29:30.354 -05:00 [INF] End processing HTTP request after 17.1676ms - 200
+2026-08-28 10:29:30.355 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:29:30.355 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:29:30.358 -05:00 [INF] Received HTTP response headers after 3.4734ms - 200
+2026-08-28 10:29:30.358 -05:00 [INF] End processing HTTP request after 3.7699ms - 200
+2026-08-28 10:29:33.927 -05:00 [INF] Start processing HTTP request POST http://localhost:5023/api/Projects
+2026-08-28 10:29:33.927 -05:00 [INF] Sending HTTP request POST http://localhost:5023/api/Projects
+2026-08-28 10:29:33.933 -05:00 [INF] Received HTTP response headers after 6.4406ms - 201
+2026-08-28 10:29:33.934 -05:00 [INF] End processing HTTP request after 6.7564ms - 201
+2026-08-28 10:29:33.938 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:29:33.938 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:29:33.941 -05:00 [INF] Received HTTP response headers after 2.8558ms - 200
+2026-08-28 10:29:33.945 -05:00 [INF] End processing HTTP request after 6.8498ms - 200
+2026-08-28 10:29:33.945 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:29:33.946 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:29:33.948 -05:00 [INF] Received HTTP response headers after 2.8898ms - 200
+2026-08-28 10:29:33.949 -05:00 [INF] End processing HTTP request after 3.0927ms - 200
+2026-08-28 10:29:34.810 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects/invitations_received?*
+2026-08-28 10:29:34.810 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects/invitations_received?*
+2026-08-28 10:29:34.817 -05:00 [INF] Received HTTP response headers after 6.9329ms - 200
+2026-08-28 10:29:34.817 -05:00 [INF] End processing HTTP request after 7.5194ms - 200
+2026-08-28 10:29:35.486 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:29:35.486 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:29:35.495 -05:00 [INF] Received HTTP response headers after 8.4046ms - 200
+2026-08-28 10:29:35.514 -05:00 [INF] End processing HTTP request after 27.785ms - 200
+2026-08-28 10:29:35.515 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:29:35.515 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:29:35.517 -05:00 [INF] Received HTTP response headers after 2.4756ms - 200
+2026-08-28 10:29:35.517 -05:00 [INF] End processing HTTP request after 2.6196ms - 200
+2026-08-28 10:29:36.974 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects/21
+2026-08-28 10:29:36.974 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects/21
+2026-08-28 10:29:36.976 -05:00 [INF] Received HTTP response headers after 1.7903ms - 200
+2026-08-28 10:29:36.977 -05:00 [INF] End processing HTTP request after 2.8896ms - 200
+2026-08-28 10:29:36.979 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Task/by_project/21?*
+2026-08-28 10:29:36.979 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Task/by_project/21?*
+2026-08-28 10:29:36.986 -05:00 [INF] Received HTTP response headers after 7.1656ms - 200
+2026-08-28 10:29:36.990 -05:00 [INF] End processing HTTP request after 11.6132ms - 200
+2026-08-28 10:30:14.237 -05:00 [INF] Start processing HTTP request POST http://localhost:5023/api/Projects/invitations
+2026-08-28 10:30:14.237 -05:00 [INF] Sending HTTP request POST http://localhost:5023/api/Projects/invitations
+2026-08-28 10:30:14.280 -05:00 [INF] Received HTTP response headers after 43.6057ms - 200
+2026-08-28 10:30:14.281 -05:00 [INF] End processing HTTP request after 43.859ms - 200
+2026-08-28 10:30:24.865 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:30:24.865 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:30:24.867 -05:00 [INF] Received HTTP response headers after 2.4841ms - 200
+2026-08-28 10:30:24.871 -05:00 [INF] End processing HTTP request after 6.2712ms - 200
+2026-08-28 10:30:24.871 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:30:24.871 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:30:24.874 -05:00 [INF] Received HTTP response headers after 2.6253ms - 200
+2026-08-28 10:30:24.874 -05:00 [INF] End processing HTTP request after 2.811ms - 200
+2026-08-28 10:30:25.433 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects/invitations_received?*
+2026-08-28 10:30:25.433 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects/invitations_received?*
+2026-08-28 10:30:25.436 -05:00 [INF] Received HTTP response headers after 2.6734ms - 200
+2026-08-28 10:30:25.439 -05:00 [INF] End processing HTTP request after 5.7704ms - 200
+2026-08-28 10:30:26.811 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:30:26.811 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:30:26.814 -05:00 [INF] Received HTTP response headers after 2.6081ms - 200
+2026-08-28 10:30:26.817 -05:00 [INF] End processing HTTP request after 5.5382ms - 200
+2026-08-28 10:30:26.817 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:30:26.817 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects?*
+2026-08-28 10:30:26.819 -05:00 [INF] Received HTTP response headers after 2.2883ms - 200
+2026-08-28 10:30:26.820 -05:00 [INF] End processing HTTP request after 2.3813ms - 200
+2026-08-28 10:30:27.366 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Projects/21
+2026-08-28 10:30:27.366 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Projects/21
+2026-08-28 10:30:27.368 -05:00 [INF] Received HTTP response headers after 1.9183ms - 200
+2026-08-28 10:30:27.369 -05:00 [INF] End processing HTTP request after 2.687ms - 200
+2026-08-28 10:30:27.370 -05:00 [INF] Start processing HTTP request GET http://localhost:5023/api/Task/by_project/21?*
+2026-08-28 10:30:27.370 -05:00 [INF] Sending HTTP request GET http://localhost:5023/api/Task/by_project/21?*
+2026-08-28 10:30:27.374 -05:00 [INF] Received HTTP response headers after 3.9067ms - 200
+2026-08-28 10:30:27.376 -05:00 [INF] End processing HTTP request after 6.3688ms - 200
+2026-08-28 10:30:32.232 -05:00 [INF] Application is shutting down...

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "vfPKTn43Ss8=",
+  "success": true,
+  "projectFilePath": "E:\\WORK\\pROYECTOS\\task_management\\desktop-app\\src\\TaskManagement.Desktop.Application\\TaskManagement.Desktop.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Gerald\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.2\\communitytoolkit.mvvm.8.4.2.nupkg.sha512",
+    "C:\\Users\\Gerald\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.11\\microsoft.extensions.dependencyinjection.abstractions.10.0.11.nupkg.sha512"
+  ],
+  "logs": []
+}

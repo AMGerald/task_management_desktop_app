@@ -1,0 +1,17 @@
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Infrastructure\bin\Debug\net10.0-windows\TaskManagement.Desktop.Infrastructure.deps.json
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Infrastructure\bin\Debug\net10.0-windows\TaskManagement.Desktop.Infrastructure.dll
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Infrastructure\bin\Debug\net10.0-windows\TaskManagement.Desktop.Infrastructure.pdb
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Infrastructure\bin\Debug\net10.0-windows\TaskManagement.Desktop.Application.dll
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Infrastructure\bin\Debug\net10.0-windows\TaskManagement.Desktop.Contracts.dll
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Infrastructure\bin\Debug\net10.0-windows\TaskManagement.Desktop.Application.pdb
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Infrastructure\bin\Debug\net10.0-windows\TaskManagement.Desktop.Contracts.pdb
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Infrastructure\obj\Debug\net10.0-windows\TaskManagement.Desktop.Infrastructure.csproj.AssemblyReference.cache
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Infrastructure\obj\Debug\net10.0-windows\TaskManagement.Desktop.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Infrastructure\obj\Debug\net10.0-windows\TaskManagement.Desktop.Infrastructure.AssemblyInfoInputs.cache
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Infrastructure\obj\Debug\net10.0-windows\TaskManagement.Desktop.Infrastructure.AssemblyInfo.cs
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Infrastructure\obj\Debug\net10.0-windows\TaskManagement.Desktop.Infrastructure.csproj.CoreCompileInputs.cache
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Infrastructure\obj\Debug\net10.0-windows\TaskMana.18370937.Up2Date
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Infrastructure\obj\Debug\net10.0-windows\TaskManagement.Desktop.Infrastructure.dll
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Infrastructure\obj\Debug\net10.0-windows\refint\TaskManagement.Desktop.Infrastructure.dll
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Infrastructure\obj\Debug\net10.0-windows\TaskManagement.Desktop.Infrastructure.pdb
+E:\WORK\PROYECTOS\task_management\desktop-app\src\TaskManagement.Desktop.Infrastructure\obj\Debug\net10.0-windows\ref\TaskManagement.Desktop.Infrastructure.dll
